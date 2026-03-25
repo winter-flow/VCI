@@ -42,8 +42,12 @@ class AvgMeter(object):
         self.avg = self.sum / self.count
         self.losses.append(val)
 
+    # def show(self):
+    #     return torch.mean(torch.stack(self.losses[np.maximum(len(self.losses)-self.num, 0):]))
+
     def show(self):
-        return torch.mean(torch.stack(self.losses[np.maximum(len(self.losses)-self.num, 0):]))
+        recent_losses = self.losses[np.maximum(len(self.losses)-self.num, 0):]
+        return torch.tensor(recent_losses, dtype=torch.float32).mean()
 
 
 def CalParams(model, input_tensor):

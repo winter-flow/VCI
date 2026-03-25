@@ -47,8 +47,8 @@ def val(model, epoch, save_path, writer, best_mae, best_epoch, opt):
     os.makedirs(res_path, exist_ok=True)
     
     mae_sum = 0
-    test_loader = test_dataset(image_root=os.path.join(opt.test_path, 'Imgs'),
-                               gt_root=os.path.join(opt.test_path, 'GT'),
+    test_loader = test_dataset(image_root=os.path.join(opt.test_path, 'Imgs/'),
+                               gt_root=os.path.join(opt.test_path, 'GT/'),
                                testsize=opt.trainsize)
 
     with torch.no_grad():
