@@ -1,4 +1,4 @@
-# Variational Causal Intervention for Mirror Perception
+# Variational Causal Intervention for Mirror Perception (AAAI27)
 
 ## Dataset
 
@@ -28,4 +28,4 @@ Download the datasets from their respective project pages and set the dataset pa
 
 ## Contact
 
-If you have any questions, please contact [zhafm1116@gmail.com](mailto:zhafm1116@gmail.com).
+If you have any questions, please contact [zhamf1116@gmail.com](mailto:zhamf1116@gmail.com).
